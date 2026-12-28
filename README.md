@@ -1,6 +1,6 @@
 # Minimal TypeScript Library Starter
 
-A small Node 24+ ESM starter for TypeScript libraries.
+A small Node 26+ ESM starter for TypeScript libraries.
 
 ## What Is Included
 
